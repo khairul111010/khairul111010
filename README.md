@@ -9,6 +9,7 @@
   <a href="https://khairul-hasan.netlify.app"><img src="https://img.shields.io/badge/Portfolio-00367B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/imkhairulhasan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:khairul.hasan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/khairul111010/khairul111010/raw/main/KhairulHasan_RESUME.pdf"><img src="https://img.shields.io/badge/Download_Resume-2EA44F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume" /></a>
 </p>
 
 ---
