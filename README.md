@@ -1,96 +1,108 @@
-<h1 align="center">Hi, I'm Khairul Hasan 👋</h1>
-<h3 align="center">Senior Software Engineer</h3>
+<h1 align="center">Hi 👋, I'm Khairul Hasan</h1>
+<h3 align="center">Full Stack Software Engineer · Node.js · NestJS · Laravel · React · Next.js · TypeScript</h3>
 
 <p align="center">
-  <a href="https://khairul-hasan.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/imkhairulhasan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:khairul.hasan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://media.giphy.com/media/Dh5q0sShxgp13DwrvG/giphy.gif" alt="Coding" width="420" />
+</p>
+
+<p align="center">
+  <a href="https://khairul-hasan.netlify.app"><img src="https://img.shields.io/badge/Portfolio-00367B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/imkhairulhasan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:khairul.hasan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### About me
+## 🚀 About me
 
-I'm a senior software engineer from **Dhaka, Bangladesh** with **6 years** of experience building fast, data-heavy **Single Page Applications** in **TypeScript**. Most of my work is on real-time dashboards, ERP systems and fintech/monitoring tools, where large datasets and live updates have to stay smooth.
+I'm a Full Stack Software Engineer with **6 years** of experience building production FinTech, ERP and SaaS platforms, owning features from the database schema to the UI.
 
-- 🔭 Currently **Senior Frontend Developer at [WeGro](https://www.wegro.global)**, building an ERP and investor platform used by **15,000+ farmers, field officers and accountants**
-- ⚡ I focus on **performance**: lazy loading, code splitting, bundle-size tuning and efficient client-side state
-- 🔄 I like **refactoring and modernizing legacy frontends** into clean, scalable architecture without breaking production
-- 🤝 I work closely with backend engineers on API integration and review PRs to keep the codebase clean
-- 🤖 Exploring AI-assisted products with **LangChain and LangGraph** (certified)
+- 🔭 Currently building ERP and investor platforms at **[WeGro](https://www.wegro.global)** with Next.js, NestJS and PostgreSQL
+- ⚙️ Backend: REST/GraphQL APIs, JWT + RBAC, PostgreSQL tuning, Redis caching, WebSockets
+- 🎨 Frontend: React, Next.js App Router, React Query, Zustand, Core Web Vitals tuning
+- 🐳 Shipping with Docker, GitHub Actions CI/CD and AWS
+- 🤖 Exploring AI agents with **LangChain** and **LangGraph** (certified)
+- 📫 Reach me at **khairul.hasan.dev@gmail.com**
 
----
+## 📈 Highlights
 
-### Tech stack
+| | |
+|---|---|
+| 🌾 **15,000+ users** | Full-stack agricultural ERP (Next.js + NestJS + PostgreSQL) |
+| 💰 **\$800K+ processed** | Investor portal with JWT auth, RBAC and bank reconciliation |
+| 🚚 **5,000+ vehicles** | Real-time fleet tracking over WebSockets for 100+ companies |
+| 📱 **bKash USSD** | Real-time monitoring of Check Balance, Send Money and Cash Out across operators |
 
-**Frameworks & languages**
+## 🛠️ Tech stack
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+**Languages**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_(ES6+)-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Socket.io](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
+
+**Frontend**
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**State, styling & data viz**
-
-![Redux](https://img.shields.io/badge/Redux_/_RTK_Query-764ABC?style=flat-square&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
-![ApexCharts](https://img.shields.io/badge/ApexCharts-008FFB?style=flat-square&logoColor=white)
 
-**Tools & other**
+**DevOps, testing & AI**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain_/_LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
----
+## 💼 Featured work
 
-### What I've built
-
-| Project | What it does | Highlights |
+| Project | What it is | Stack |
 |---|---|---|
-| **[WeGro ERP & Investor App](https://www.wegro.global)** | ERP for agricultural operations, with investor management and financial reconciliation | 15,000+ users · investor portal handling **$800K+** in transactions · bank reconciliation panel with zero errors · multi-role analytics dashboards |
-| **[Fleetblox](https://www.fleetblox.com)** | AI-powered fleet management platform | Real-time vehicle tracking and health monitoring · dashboards for **100+ fleet companies (5,000+ vehicles)** · smooth rendering under high-frequency live data |
-| **[Anchorbooks](https://anchorbooks.ai)** | Accounting software with automation and AI integration | Real-time financial reporting · multi-currency and multi-entity support |
-| **USSD Monitoring System for bKash** | Real-time monitoring of USSD service activity | Live dashboards and data visualizations built with ApexCharts and D3.js |
+| [**WeGro ERP & Investor App**](https://dev.wegro.global) | ERP for agricultural operations, investor management and financial reconciliation | Next.js, NestJS, PostgreSQL, Redis, Docker |
+| [**Fleetblox**](https://dev.fleetblox.com/) | AI-powered fleet management: live tracking, vehicle health, route optimization | React, Node.js, WebSockets, Redux Toolkit, Cypress |
+| [**Anchorbooks**](https://anchorbooks.ai) | Accounting platform with LLM automation and Zoho / QuickBooks sync | React, NestJS, Laravel, PostgreSQL, D3.js |
 
----
+## 🏅 Certifications
 
-### What I focus on
+- [LangChain — LangChain Academy](https://academy.langchain.com/certificates/lkxbxekrwo)
+- [LangGraph — LangChain Academy](https://academy.langchain.com/certificates/lirqamhvss)
 
-```ts
-const khairul = {
-  role: "Senior Frontend Engineer",
-  location: "Dhaka, Bangladesh",
-  core: ["Angular", "TypeScript", "RxJS", "React", "Next.js"],
-  strengths: [
-    "Data-intensive SPAs & real-time dashboards",
-    "Performance: lazy loading, code splitting, bundle size",
-    "Legacy refactoring & frontend modernization",
-    "Reusable component libraries",
-    "Clean, lean, responsive CSS",
-  ],
-  workStyle: ["API-first collaboration with backend teams", "Thorough PR reviews"],
-  openTo: "Frontend roles building complex, real-time web apps",
-};
-```
-
----
-
-### GitHub stats
+## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=khairul111010&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khairul111010&layout=compact&hide_border=true" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=khairul111010&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khairul111010&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=khairul111010&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-<p align="center">💬 Open to new opportunities. Feel free to reach out at <a href="mailto:khairul.hasan.dev@gmail.com">khairul.hasan.dev@gmail.com</a></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=khairul111010&color=00367B&style=flat-square" alt="Profile views" />
+</p>
